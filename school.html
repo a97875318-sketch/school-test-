@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مدرسة عمر بن عبد العزيز - الإنجليزية</title>
+
+<style>
+/* إعدادات عامة */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', Arial; direction: rtl; background: #f0f2f5; color: #333; }
+
+/* شريط الأخبار المتحرك */
+.news-bar {
+    background: #ff7a59;
+    color: white;
+    padding: 8px 0;
+    font-size: 14px;
+    overflow: hidden;
+    position: relative;
+    z-index: 1001;
+}
+.news-content {
+    display: inline-block;
+    white-space: nowrap;
+    animation: marquee 20s linear infinite;
+}
+@keyframes marquee {
+    0% { transform: translateX(-100%); }
+    100% { transform: translateX(100%); }
+}
+
+/* القسم الرئيسي مع رابط الخلفية المباشر من ImgBB */
+.hero {
+    height: 90vh;
+    /* لاحظ الرابط يبدأ بـ i.ibb.co وينتهي بـ .jpg */
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.7)), 
+                      url('https://i.ibb.co/7x8vhm5s/img44.jpg'); 
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.hero-content {
+    background: rgba(0, 0, 0, 0.5);
+    padding: 40px;
+    border-radius: 30px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.2);
+}
+
+/* الصورة الدائرية مع الرابط المباشر من ImgBB */
+.profile-img {
+    width: 250px;   
+    height: 250px;  
+    border-radius: 50%;
+    object-fit: cover;
+    border: 8px solid #fff; 
+    margin-bottom: 20px;    
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+.hero h1 { font-size: 45px; margin-bottom: 5px; color: #ffeb3b; } 
+.hero h2 { font-size: 22px; margin-bottom: 15px; }
+
+/* البطاقات التعليمية */
+.cards {
+    display: flex;
+    justify-content: center;
+    margin-top: -80px;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 0 20px 50px;
+}
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    width: 240px;
+    text-align: center;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    transition: 0.3s;
+    border-bottom: 5px solid #ff7a59;
+}
+.card:hover { transform: translateY(-10px); background: #fffdf9; }
+.card img { width: 70px; margin-bottom: 15px; }
+
+/* قسم السبورة */
+.chalkboard-section {
+    background: #26433a; 
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+    border: 15px solid #5d4037; 
+    margin: 50px 20px;
+    border-radius: 10px;
+    box-shadow: inset 0 0 50px rgba(0,0,0,0.5);
+}
+.chalk-text {
+    font-family: 'Comic Sans MS', cursive, sans-serif; 
+    font-size: 24px;
+    line-height: 2;
+    border-bottom: 2px dashed rgba(255,255,255,0.3);
+    display: inline-block;
+}
+
+footer {
+    background: #2c3e50;
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+    .profile-img { width: 180px; height: 180px; }
+    .hero h1 { font-size: 30px; }
+}
+</style>
+</head>
+<body>
+
+    <div class="news-bar">
+        <div class="news-content">
+            📢 تنبيه: تبدأ اختبارات الشهر القادم في تاريخ 15 مايو .. تمنياتنا لطلاب مدرسة عمر بن عبد العزيز بالتوفيق والنجاح 🎓
+        </div>
+    </div>
+
+    <div class="hero">
+        <div class="hero-content">
+            <img src="https://i.ibb.co/xtJpGZCp/img7.jpg" alt="Logo" class="profile-img">
+            <h1>مدرسة عمر بن عبد العزيز</h1>
+            <h2>بوابة تعلم اللغة الإنجليزية التفاعلية</h2>
+            <p style="font-size: 18px; color: #ddd;">مستقبلك يبدأ بكلمة.. فتعلمها معنا</p>
+        </div>
+    </div>
+
+    <div class="cards">
+        <div class="card">
+            <img src="https://img.icons8.com/color/96/books.png">
+            <h3>المناهج</h3>
+            <p>جميع كتب الإنجليزية المدرسية في مكان واحد</p>
+        </div>
+        <div class="card">
+            <img src="https://img.icons8.com/color/96/medal.png">
+            <h3>أوائل الطلبة</h3>
+            <p>لوحة شرف المتميزين في اللغة الإنجليزية</p>
+        </div>
+        <div class="card">
+            <img src="https://img.icons8.com/color/96/video-conference.png">
+            <h3>حصص زووم</h3>
+            <p>روابط الحصص الافتراضية المباشرة</p>
+        </div>
+        <div class="card">
+            <img src="https://img.icons8.com/color/96/exam.png">
+            <h3>بنك الأسئلة</h3>
+            <p>نماذج اختبارات شاملة لجميع الوحدات</p>
+        </div>
+    </div>
+
+    <div class="chalkboard-section">
+        <div class="chalk-text">
+            ✏️ حكمة اليوم:<br>
+            "Education is the most powerful weapon which you can use to change the world"
+        </div>
+    </div>
+
+    <footer>
+        <p>تحت إشراف قسم اللغة الإنجليزية - مدرسة عمر بن عبد العزيز</p>
+        <p style="font-size: 12px; margin-top: 10px; opacity: 0.6;">© 2026 جميع الحقوق محفوظة</p>
+    </footer>
+
+</body>
+</html>
